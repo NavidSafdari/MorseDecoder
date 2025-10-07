@@ -1,0 +1,23 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Project files you don't want to track
+x64/
+Debug/
+Release/
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.log
+
+# Executables and build artifacts
+*.exe
+*.dll
+*.lib
+
+# OS
+Thumbs.db
+Desktop.ini
